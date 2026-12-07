@@ -1,0 +1,8 @@
+{
+  "name": "SheetCraft — AppSheet Builder for Google Sheets & Apps Script",
+  "description": "Build interactive no-code applications connected directly to your Google Sheets and Google Sheet Apps Scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
